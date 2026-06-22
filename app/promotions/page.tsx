@@ -87,7 +87,7 @@ export default function PromotionsPage() {
       </section>
 
       {/* FAQ Section */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 border-t border-border pt-16">
+      {/* <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 border-t border-border pt-16">
         <h2 className="text-3xl font-light text-foreground mb-12 text-center">Frequently Asked Questions</h2>
 
         <div className="max-w-3xl mx-auto space-y-6">
@@ -115,7 +115,7 @@ export default function PromotionsPage() {
             </div>
           ))}
         </div>
-      </section>
+      </section> */}
 
       {/* Footer */}
       <footer className="border-t border-border bg-muted/30 mt-12">
